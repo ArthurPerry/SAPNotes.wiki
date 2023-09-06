@@ -1,5 +1,7 @@
 # Groovy scripts for SAP Commerce
 
+[SAP Help Portal](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/d97b2ab46fde43a78640036ebf68e106/146b253dc86a431aae4594e873785e56.html)
+
 ## Retrieve Client Secret for ExposedOAuthCredential
 ```
 import de.hybris.platform.servicelayer.search.FlexibleSearchService;
