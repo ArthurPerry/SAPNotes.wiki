@@ -1,0 +1,1 @@
+This is the home of notes for SAP Commerce.
